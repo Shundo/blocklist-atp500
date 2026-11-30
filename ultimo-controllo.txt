@@ -1,4 +1,4 @@
-ultimo-controllo: 2026-11-29T12:12:03Z
+ultimo-controllo: 2026-11-30T13:59:24Z
 esito-tracker: ERRORE: irraggiungibile (HTTPError)
 ultimo-tracker-riuscito: 2026-10-20T08:41:39Z
 domini-pubblicati: 97
