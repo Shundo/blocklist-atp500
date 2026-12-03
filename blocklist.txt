@@ -37,6 +37,7 @@ cineblog01.digital
 cineblog01.fun
 cineblog01.guru
 cineblog01.run
+cineblog01.sbs
 cineblog01.watch
 cineblog01.work
 cineblog01.world
