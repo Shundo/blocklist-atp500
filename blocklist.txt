@@ -44,6 +44,7 @@ cineblog01.world
 cineblog01.wtf
 cinezo.org
 eurostream.beer
+eurostream.buzz
 eurostream.fit
 eurostream.fun
 eurostream.hair
