@@ -63,6 +63,7 @@ guardaplay.online
 guardoserie.courses
 guardoseries.cyou
 guardoseries.shop
+hydrahd.app
 hydrahd.gd
 hydrahd.ws
 mapple.fun
