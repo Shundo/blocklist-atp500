@@ -79,6 +79,7 @@ streamingcommunityz.nexus
 streamingcommunityz.photography
 streamingcommunityz.photos
 streamingcommunityz.pictures
+streamingcommunityz.place
 streamingcommunityz.promo
 streamingcommunityz.racing
 streamingcommunityz.rip
