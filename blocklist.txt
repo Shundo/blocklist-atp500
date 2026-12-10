@@ -1,4 +1,5 @@
 7movies.ac
+7movies.info
 altadefinizione.fast
 altadefinizionex.bar
 altadefinizionex.fit
