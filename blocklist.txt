@@ -33,6 +33,7 @@ cineblog001.tattoo
 cineblog001.tires
 cineblog01.beer
 cineblog01.boutique
+cineblog01.cam
 cineblog01.casa
 cineblog01.digital
 cineblog01.fun
