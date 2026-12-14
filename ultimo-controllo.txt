@@ -1,5 +1,5 @@
-ultimo-controllo: 2026-12-13T18:01:20Z
+ultimo-controllo: 2026-12-14T19:39:46Z
 esito-tracker: ERRORE: irraggiungibile (HTTPError)
 ultimo-tracker-riuscito: 2026-10-20T08:41:39Z
-domini-pubblicati: 108
+domini-pubblicati: 109
 sorgente: https://domains-tracker.server66.workers.dev/status
