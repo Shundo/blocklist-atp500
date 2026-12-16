@@ -1,6 +1,7 @@
 7movies.ac
 7movies.fyi
 7movies.info
+7movies.la
 altadefinizione.fast
 altadefinizionex.bar
 altadefinizionex.fit
@@ -39,6 +40,7 @@ cineblog01.casa
 cineblog01.digital
 cineblog01.fun
 cineblog01.guru
+cineblog01.monster
 cineblog01.run
 cineblog01.sbs
 cineblog01.watch
