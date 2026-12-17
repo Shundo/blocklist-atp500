@@ -79,6 +79,7 @@ streamingcommunityz.boo
 streamingcommunityz.build
 streamingcommunityz.dad
 streamingcommunityz.day
+streamingcommunityz.eat
 streamingcommunityz.meme
 streamingcommunityz.mov
 streamingcommunityz.nexus
