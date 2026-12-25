@@ -11,9 +11,11 @@ altadefinizionex.live
 altadefinizionex.me
 altadefinizionex.surf
 altadefinizionex.vip
+animeunity.cv
 animeunity.so
 animeunity.to
 animeworld.ac
+cb01one.world
 cb01uno.club
 cb01uno.cyou
 cb01uno.homes
@@ -67,10 +69,12 @@ guardaplay.info
 guardaplay.online
 guardoserie.courses
 guardoseries.cyou
+guardoseries.quest
 guardoseries.shop
 hydrahd.app
 hydrahd.gd
 hydrahd.ws
+loonex.eu
 mapple.fun
 mapplee.com
 monochrome.tf
@@ -90,6 +94,7 @@ streamingcommunityz.photography
 streamingcommunityz.photos
 streamingcommunityz.pictures
 streamingcommunityz.place
+streamingcommunityz.prof
 streamingcommunityz.promo
 streamingcommunityz.racing
 streamingcommunityz.rip

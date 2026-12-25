@@ -1,5 +1,5 @@
-ultimo-controllo: 2026-12-25T10:48:31Z
-esito-tracker: ERRORE: irraggiungibile (HTTPError)
-ultimo-tracker-riuscito: 2026-10-20T08:41:39Z
-domini-pubblicati: 116
-sorgente: https://domains-tracker.server66.workers.dev/status
+ultimo-controllo: 2026-12-25T21:03:35Z
+esito-tracker: ok, 8 domini
+ultimo-tracker-riuscito: 2026-12-25T21:03:25Z
+domini-pubblicati: 121
+sorgente: https://raw.githubusercontent.com/AstraeLabs/Domains/refs/heads/main/domains.json

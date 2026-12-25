@@ -65,6 +65,11 @@
    "fonte": "reindirizzamento da altadefinizione.fast",
    "ultimo": "2026-12-25"
   },
+  "animeunity.cv": {
+   "primo": "2026-12-25",
+   "fonte": "viewdb",
+   "ultimo": "2026-12-25"
+  },
   "animeunity.so": {
    "primo": "2026-09-13",
    "ultimo": "2026-10-19",
@@ -79,6 +84,11 @@
    "primo": "2026-09-13",
    "ultimo": "2026-12-25",
    "fonte": "viewdb"
+  },
+  "cb01one.world": {
+   "primo": "2026-12-25",
+   "fonte": "viewdb",
+   "ultimo": "2026-12-25"
   },
   "cb01uno.club": {
    "primo": "2026-10-01",
@@ -113,7 +123,7 @@
   "ccineblog01.rest": {
    "primo": "2026-11-15",
    "fonte": "reindirizzamento da cineblog01.beer",
-   "ultimo": "2026-12-24"
+   "ultimo": "2026-12-25"
   },
   "cine-blog01.one": {
    "primo": "2026-12-01",
@@ -345,6 +355,11 @@
    "fonte": "viewdb",
    "ultimo": "2026-10-22"
   },
+  "guardoseries.quest": {
+   "primo": "2026-12-25",
+   "fonte": "viewdb",
+   "ultimo": "2026-12-25"
+  },
   "guardoseries.shop": {
    "primo": "2026-10-03",
    "fonte": "viewdb",
@@ -364,6 +379,11 @@
    "primo": "2026-09-13",
    "ultimo": "2026-12-25",
    "fonte": "viewdb"
+  },
+  "loonex.eu": {
+   "primo": "2026-12-25",
+   "fonte": "viewdb",
+   "ultimo": "2026-12-25"
   },
   "mapple.fun": {
    "primo": "2026-09-18",
@@ -458,6 +478,11 @@
   "streamingcommunityz.place": {
    "primo": "2026-12-08",
    "fonte": "reindirizzamento da streamingcommunityz.boo",
+   "ultimo": "2026-12-25"
+  },
+  "streamingcommunityz.prof": {
+   "primo": "2026-12-25",
+   "fonte": "viewdb",
    "ultimo": "2026-12-25"
   },
   "streamingcommunityz.promo": {
@@ -581,5 +606,5 @@
    "fonte": "viewdb"
   }
  },
- "ultimo_tracker_riuscito": "2026-10-20T08:41:39Z"
+ "ultimo_tracker_riuscito": "2026-12-25T21:03:25Z"
 }
