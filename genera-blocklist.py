@@ -48,7 +48,7 @@ import urllib.request
 from pathlib import Path
 from urllib.parse import urlparse
 
-ENDPOINT = "https://domains-tracker.server66.workers.dev/status"
+ENDPOINT = "https://raw.githubusercontent.com/AstraeLabs/Domains/refs/heads/main/domains.json"
 CARTELLA = Path(__file__).resolve().parent
 USCITA = CARTELLA / "blocklist.txt"
 REGISTRO = CARTELLA / "registro.json"
