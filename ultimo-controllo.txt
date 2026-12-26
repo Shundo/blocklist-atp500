@@ -1,5 +1,5 @@
-ultimo-controllo: 2026-12-25T21:03:35Z
+ultimo-controllo: 2026-12-26T10:19:03Z
 esito-tracker: ok, 8 domini
-ultimo-tracker-riuscito: 2026-12-25T21:03:25Z
-domini-pubblicati: 121
+ultimo-tracker-riuscito: 2026-12-26T10:18:52Z
+domini-pubblicati: 122
 sorgente: https://raw.githubusercontent.com/AstraeLabs/Domains/refs/heads/main/domains.json
