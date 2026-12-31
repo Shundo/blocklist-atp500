@@ -64,6 +64,7 @@ eurostream.skin
 filmpertutti.garden
 filmsenzalimiti.study
 guardaplay.autos
+guardaplay.beauty
 guardaplay.cam
 guardaplay.info
 guardaplay.online
@@ -106,6 +107,7 @@ streamingcommunityz.sarl
 streamingcommunityz.services
 streamingcommunityz.shiksha
 streamingcommunityz.taxi
+streamingcommunityz.tours
 streamingunity.day
 streamingunity.fun
 streamingunity.win
