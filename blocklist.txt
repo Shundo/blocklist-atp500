@@ -16,6 +16,7 @@ animeunity.so
 animeunity.to
 animeworld.ac
 cb01one.digital
+cb01one.space
 cb01one.world
 cb01uno.club
 cb01uno.cyou
@@ -103,6 +104,7 @@ streamingcommunityz.place
 streamingcommunityz.prof
 streamingcommunityz.promo
 streamingcommunityz.racing
+streamingcommunityz.rentals
 streamingcommunityz.rip
 streamingcommunityz.sarl
 streamingcommunityz.services
